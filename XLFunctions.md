@@ -1,5 +1,3 @@
-# Worksheet Functions
-
 ## Namespace : qr
 
 * **VanillaSwap**
