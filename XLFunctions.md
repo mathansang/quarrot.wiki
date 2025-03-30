@@ -2,9 +2,11 @@
 
 ## Namespace : qr
 
----
-* VanillaSwap
+* **VanillaSwap**
+`=qr.VanillaSwap(notional,maturityTenor,fixedRate,swapSide,tradeDate,swapCode,curveData,valueDate,outputType,optionalArg)`
+
 * FixedBond
+
 * BootstrapIRS
 
 
